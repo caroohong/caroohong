@@ -6,7 +6,7 @@ Passionate about building secure, scalable web applications and turning data int
 
 ## 🌟 About Me
 
-- 🎓 Final-year undergraduate student (GPA: 6.4/7) with hands-on experience in **full-stack development**, **data engineering**, and **applied AI**.
+- 🎓 Final-year undergraduate student with hands-on experience in **full-stack development**, **data engineering**, and **applied AI**.
 - 🔧 Skilled in **Python**, **JavaScript**, **SQL**, **Ruby on Rails**, **React**, **Node.js**, **HTML**, **CSS**, and **AWS cloud services** (S3, Lambda, Glue, Athena, EMR, Step Functions).
 - 📊 Built **interactive dashboards** in **Metabase** and **Tableau** for urban planning and commercial location analysis—translating complex datasets into actionable business insights.
 - 🔒 Implemented **secure web applications** following OWASP best practices (JWT, RBAC, input sanitization) to prevent IDOR, XSS, and SQL injection.
