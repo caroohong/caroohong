@@ -1,10 +1,10 @@
-## Hi there 👋
+## Hi!
 
 I'm Carolina, a computer science engineer based in Chile.
 
 Passionate about building secure, scalable web applications and turning data into strategic insights.
 
-## 🌟 About Me
+## About Me
 
 - 🎓 Final-year undergraduate student with hands-on experience in **full-stack development**, **data engineering**, and **applied AI**.
 - 🔧 Skilled in **Python**, **JavaScript**, **SQL**, **Ruby on Rails**, **React**, **Node.js**, **HTML**, **CSS**, and **AWS cloud services** (S3, Lambda, Glue, Athena, EMR, Step Functions).
